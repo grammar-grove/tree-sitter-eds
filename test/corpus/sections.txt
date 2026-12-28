@@ -1,0 +1,31 @@
+=======================
+Sections and statements
+=======================
+
+[General]
+Enabled = true
+Name = Example
+
+[Server]
+Host = localhost
+Port = 8080
+
+---
+
+(source_file
+  (section
+    (section_name)
+    (statement
+      (key)
+      (value))
+    (statement
+      (key)
+      (value)))
+  (section
+    (section_name)
+    (statement
+      (key)
+      (value))
+    (statement
+      (key)
+      (value))))
